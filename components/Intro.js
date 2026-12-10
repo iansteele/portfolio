@@ -8,7 +8,7 @@ function Intro() {
         <div className="relative">
           <span className="fixed w-10/12 max-w-7xl h-auto transform -translate-x-1/2 -translate-y-1/2 rounded-full opacity-10 aspect-square -z-10 left-1/2 top-1/2 bg-brand-secondary blur-[160px]" />
           <Image
-            className="z-10 block w-4/12 mx-auto hue-rotate-[80deg]"
+            className="z-10 block max-w-sm w-3/4 mx-auto hue-rotate-[80deg]"
             src={"/img/hero4.png"}
             alt="A teacher presenting a lesson to their classroom in an third-party app with screenshots of the ILClassroom course material."
             width={600}
