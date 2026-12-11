@@ -99,6 +99,17 @@
     background-size: 24px 24px;
   }
 
+  .bg-blur {
+    /* rgb(from var(--color-brand-primary) r g b / 0.8) */
+    background: linear-gradient(
+      180deg,
+      rgb(from var(--color-brand-primary) r g b / 0.9) 0%,
+      rgb(from var(--color-brand-primary) r g b / 0.75) 70%,
+      rgb(from var(--color-brand-primary) r g b / 0.5) 100%
+    );
+    backdrop-filter: blur(2rem);
+  }
+
   h1,
   h2,
   h3,
@@ -126,18 +137,12 @@
   }
 
   p,
-  ul,
-  ol {
-    @apply mt-4;
-  }
-
-  p,
   li {
-    @apply lg:text-xl font-normal max-w-[60ch];
+    @apply lg:text-xl font-normal;
   }
 
   ul {
-    @apply pl-5 list-disc;
+    @apply list-disc;
   }
 
   li {

@@ -4,7 +4,9 @@ import React from "react";
 
 function SectionWrapper(props) {
   return (
-    <section className="mx-auto mt-8 max-w-prose">{props.children}</section>
+    <section className="flex flex-col gap-8 mx-auto mt-8 max-w-prose">
+      {props.children}
+    </section>
   );
 }
 

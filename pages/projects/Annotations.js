@@ -134,14 +134,7 @@ function Annotations(props) {
 
         <SectionWrapper>
           <SectionHeading>Ideation</SectionHeading>
-          <Image
-            className="w-full col-span-2 py-10 rounded-xl"
-            src={"/img/annotation/DotVote.svg"}
-            alt="Graphic illustration representing the dot voting exercise the team used to prioritize hypothesis statements"
-            width="640"
-            height="160"
-            sizes="(min-width: 100%) 100vw"
-          />
+
           {/* FIXME: use this section to better explain what the screenshots below were seeking to achieve. What worked, what didn't? */}
           <p>
             We wanted to stress-test what annotating on our lesson cards would
