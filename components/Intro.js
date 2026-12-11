@@ -3,7 +3,7 @@ import Image from "next/image";
 
 function Intro() {
   return (
-    <div className="relative z-0 flex flex-col items-center w-full max-w-screen-xl gap-4 min-h-[50dvh] dot-grid-overlay bg-texture lg:gap-16 text-brand-tertiary">
+    <div className="relative z-0 flex flex-col items-center w-full max-w-screen-xl gap-4 min-h-[50dvh] dot-grid-overlay lg:gap-16 text-brand-tertiary">
       <div className="relative z-20 flex flex-col justify-center flex-grow w-full min-w-0 col-span-2 mr-auto slide-in-bottom">
         <div className="relative">
           <span className="fixed w-10/12 max-w-7xl h-auto transform -translate-x-1/2 -translate-y-1/2 rounded-full opacity-10 aspect-square -z-10 left-1/2 top-1/2 bg-brand-secondary blur-[160px]" />
